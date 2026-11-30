@@ -97,6 +97,14 @@ body {
     padding: 5px;
   }
 
+  ul {
+    font-size: calc(10px + 1vw);
+  }
+
+  .align-center {
+    text-align: center;
+  }
+
   @keyframes spin {
     0% { transform: rotate(0deg); }
     50% { transform: rotate(180deg); }
@@ -420,7 +428,7 @@ body {
     display: grid;
     grid-template-columns: 40% 60%;
     min-height: 50vh;
-    max-height: 120vh;
+    max-height: 150vh;
     width: 100%;
     align-items: center;
     justify-content: space-between;
@@ -525,6 +533,27 @@ body {
     border-bottom: 2px dotted black;
   }
 
+  .half-width {
+  max-width: 50%;
+}
+
+.headshot {
+  display: block;
+  align-self: center;
+  max-width: 500px;
+  max-height: 500px;
+  padding: 24px;
+}
+
+.hello {
+  font-size: clamp(14px, calc(12px + 1vw ), 32px);
+}
+
+.research {
+  padding: 24px;
+}
+
+
   @media screen and (max-width: 1000px) {
     #trust-and-safety {
       margin-left: 0vw;
@@ -546,6 +575,14 @@ body {
       width: calc(12vh + 10vw);
       height: calc(12vh + 10vw);
       left: 70vw;
+    }
+
+    .half-width {
+      max-width: 100%;
+    }
+
+    .research .inline {
+      flex-direction: column;
     }
   }
 
@@ -612,12 +649,4 @@ body {
 .proj-button {
   flex-direction: column;
   width: 100%;
-}
-
-.half-width {
-  max-width: 50%;
-}
-
-.hello {
-  font-size: clamp(14px, calc(12px + 1vw ), 32px);
 }
